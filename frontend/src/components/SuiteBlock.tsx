@@ -57,7 +57,7 @@ export default function SuiteBlock() {
   return (
     <div className="card p-6">
       <h3 className="mb-1 text-sm font-semibold text-slate-700 dark:text-slate-200">
-        Part of a suite of Copilot reporting tools
+        Part of a suite of Microsoft 365 reporting tools
       </h3>
       <p className="mb-5 text-sm text-slate-500 dark:text-slate-400">
         Four self-hosted, containerised solutions that report on different corners of
