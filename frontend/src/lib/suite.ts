@@ -45,4 +45,12 @@ export const SUITE: SuiteSolution[] = [
       "Scores your Copilot Studio agents against a weighted catalogue of patterns and practices, with an optional LLM judge.",
     repo: "https://github.com/loryanstrant/AgentQualityReporter",
   },
+  {
+    id: "m365-xray",
+    name: "X-Ray",
+    eyebrow: "M365",
+    description:
+      "Inventories an entire Microsoft 365 tenant and reports on it in a connected way: who owns what, how active it is, how objects relate, what has changed and what is risky.",
+    repo: "https://github.com/loryanstrant/M365XRay",
+  },
 ];
