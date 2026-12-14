@@ -1,5 +1,17 @@
 # M365 Copilot Cowork Reporter
 
+> ## ⛔ Retired — replaced by Microsoft Copilot Insights
+>
+> **The M365 Copilot Cowork Reporter is retired and no longer maintained.** It has been replaced by
+> **[Microsoft Copilot Insights](https://github.com/loryanstrant/MicrosoftCopilot-Insights)**, which
+> combines the Copilot Usage Reporter, the Copilot Prompt Analyser and the Cowork Reporter into a
+> single product.
+>
+> This repository is archived and read-only. Existing installations keep working and the setup
+> instructions below are left in place for reference, but they will not be updated. **New
+> installations should start with
+> [Microsoft Copilot Insights](https://github.com/loryanstrant/MicrosoftCopilot-Insights).**
+
 Self-hosted consumption and usage reporting for **Microsoft 365 Copilot Cowork**. Cowork has no
 single reporting API, so this is a **collector**: it joins Azure cost, Copilot credits, task
 adoption and Purview audit into one durable store and serves a web dashboard. No Fabric, no
